@@ -62,7 +62,7 @@ La preuve : les deux previews affichent deux profils totalement différents
 
 ## Aperçu
 
-![Aperçu de la fiche profil](screenshot.png)
+![Aperçu de la fiche profil](screenshot.jpg)
 
 ## Previews
 
